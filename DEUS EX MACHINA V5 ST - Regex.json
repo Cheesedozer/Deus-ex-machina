@@ -191,6 +191,57 @@
         "maxDepth": null
     },
     {
+        "id": "0ad12d09-e83c-47b0-93cc-f0da9922143c",
+        "scriptName": "DEM - Remove leaked thinking from context",
+        "findRegex": "/(?<![\\s\\S])\\s*(?:<CoT_scheme>\\s*)?(?:<(?:think(?:ing)?|thoughts?)\\s*>|(?!(?:(?!<\\/(?:think(?:ing)?|thoughts?)\\s*>)[\\s\\S])*?(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->))))\\s*((?:(?!<\\/(?:think(?:ing)?|thoughts?)\\s*>)[\\s\\S])*?)\\s*(?:\\n[ \\t]*Let['’]s write:[^\\n]*)?\\s*<\\/(?:think(?:ing)?|thoughts?)\\s*>\\s*(?:<\\/CoT_scheme>\\s*)?(?=\\S)/i",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": 1,
+        "maxDepth": null
+    },
+    {
+        "id": "2c8411f4-5a9d-4964-b8fc-f6ec23216246",
+        "scriptName": "DEM - Remove leaked thinking from context (unclosed)",
+        "findRegex": "/(?<![\\s\\S])\\s*(?:<CoT_scheme>\\s*)?<(?:think(?:ing)?|thoughts?)\\s*>(?:(?!<\\/(?:think(?:ing)?|thoughts?)\\s*>|(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->)))[\\s\\S])*\\s*(?=[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b)/i",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": 1,
+        "maxDepth": null
+    },
+    {
+        "id": "d2f0b5e1-9506-431c-a46c-7eb56be2c7c3",
+        "scriptName": "DEM - Remove leaked thinking from context (no tags)",
+        "findRegex": "/(?<![\\s\\S])\\s*(?:[-*•·][ \\t]*)?Context[ \\t]*:(?:(?!(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->)))[\\s\\S])*?\\n[ \\t]*(?:[-*•·][ \\t]*)?Prose Plan[ \\t]*:(?:(?!(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->)))[\\s\\S])*\\s*(?=[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b)/i",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": 1,
+        "maxDepth": null
+    },
+    {
         "id": "1a028174-b5f2-4587-8841-8517d7b5f9fe",
         "scriptName": "DEM - @Memory read latest recap",
         "findRegex": "/{{#if .TRIGGER_OUTDATED_VERSION_TRIPWIRE_DO_NOT_DEFINE}}(?!){{/if}}^(?:(?=^(?![\\s\\S]*?<(?:exchange|recap)>[\\s\\S]*?<(?:exchange|recap)>)[\\s\\S]*?<((?:exchange|recap))>(?=[^<>]*[^\\s<>])[^<>]+<\\/\\1>)|)/i",
@@ -275,6 +326,57 @@
         "substituteRegex": 0,
         "minDepth": 0,
         "maxDepth": 1
+    },
+    {
+        "id": "5daff70d-9c37-4522-aa0b-19337224a8e1",
+        "scriptName": "DEM - Leaked thinking as a plan card",
+        "findRegex": "/(?<![\\s\\S])\\s*(?:<CoT_scheme>\\s*)?(?:<(?:think(?:ing)?|thoughts?)\\s*>|(?!(?:(?!<\\/(?:think(?:ing)?|thoughts?)\\s*>)[\\s\\S])*?(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->))))\\s*((?:(?!<\\/(?:think(?:ing)?|thoughts?)\\s*>)[\\s\\S])*?)\\s*(?:\\n[ \\t]*Let['’]s write:[^\\n]*)?\\s*<\\/(?:think(?:ing)?|thoughts?)\\s*>\\s*(?:<\\/CoT_scheme>\\s*)?(?=\\S)/i",
+        "replaceString": "<scene_plan>\n<summary>Scene Plan</summary>\n<details>\n$1\n</details>\n</scene_plan>\n",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": true,
+        "promptOnly": false,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
+    },
+    {
+        "id": "64d64ea9-c712-431a-975e-f264bc508a70",
+        "scriptName": "DEM - Leaked thinking as a plan card (unclosed)",
+        "findRegex": "/(?<![\\s\\S])\\s*(?:<CoT_scheme>\\s*)?<(?:think(?:ing)?|thoughts?)\\s*>\\s*(?!<\\/)/i",
+        "replaceString": "<scene_plan>\n<summary>Scene Plan</summary>\n<details>\n",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": true,
+        "promptOnly": false,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
+    },
+    {
+        "id": "af69c54f-49b5-46cb-9c7b-3c85b9647457",
+        "scriptName": "DEM - Leaked thinking as a plan card (no tags)",
+        "findRegex": "/(?<![\\s\\S])\\s*(?=(?:[-*•·][ \\t]*)?Context[ \\t]*:(?:(?!(?:^|\\n)[ \\t]*<(?:ooc|tracker|prose|(?:phi(?:['’]?s|_s)?[ _-]?)?scratch[ _-]?pad|companions|cyoa|recap|exchange|story_so_far|continuity|status|bond|relationships|threads|story_threads|plotlines|diary|diaries|meanwhile|truths|hidden_truths|outline|story_arcs|foreshadow|foreshadowing|psych|psychological_states|momentum|momentum_engine|undercurrents|conflict|face|extra|sage|scene_plan|scene_reasoning)\\b[^<>\\n]*>(?!`|[ \\t]*(?:→|->)))[\\s\\S])*?\\n[ \\t]*(?:[-*•·][ \\t]*)?Prose Plan[ \\t]*:)/i",
+        "replaceString": "<scene_plan>\n<summary>Scene Plan</summary>\n<details>\n",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": true,
+        "promptOnly": false,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
     },
     {
         "id": "ca5efa64-362a-4ed1-b452-8c8d178fecfc",
